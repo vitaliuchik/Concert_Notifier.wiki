@@ -4,6 +4,5 @@
 * Інсталював python-бібліотеку gmusicapi для взаємодії з Google Play Music
 * Ознайомився з документацією gmusicapi
 * Використовуючи gmusicapi, реалізував доступ до свого Google Play Music акаунту
-***
-**Проблеми:**
+'''Проблеми:'''
 * Не існує (або не знайшов) офіційного Google Play Music API
