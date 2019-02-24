@@ -18,7 +18,6 @@
 ----
 Щоб отримати доступ до API потрібно пройти авторизацію, один раз запустивши скрипт та ввівши отриманий ключ у консоль:
 ----
-from gmusicapi import Mobileclient
-api = Mobileclient()
-api.perform_oauth()
- 
+ from gmusicapi import Mobileclient
+ api = Mobileclient()
+ api.perform_oauth()
