@@ -1,1 +1,1 @@
-Welcome to the Concert_reminder wiki!
+{{SUBST:AFD}}
