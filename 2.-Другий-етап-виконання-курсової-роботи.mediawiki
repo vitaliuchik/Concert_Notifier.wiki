@@ -1,1 +1,58 @@
-...
+===Опис вхідних даних===
+З головної музичної фонотеки програма отримує список python об'єктів типу словник. В одному словнику знаходиться інформація про один музичний трек.
+
+Приклад такого словника:
+
+ {
+ 'comment':'',
+ 'rating':'0',
+ 'albumArtRef':[{'url': 'http://lh6.ggpht.com/...'}],
+ 'artistId':['Aod62yyj3u3xsjtooghh2glwsdi'],
+ 'composer':'',
+ 'year':2011,
+ 'creationTimestamp':'1330879409467830',
+ 'id':'5924d75a-931c-30ed-8790-f7fce8943c85',
+ 'album':'Heritage ',
+ 'totalDiscCount':0,
+ 'title':'Haxprocess',
+ 'recentTimestamp':'1372040508935000',
+ 'albumArtist':'',
+ 'trackNumber':6,
+ 'discNumber':0,
+ 'deleted':False,
+ 'storeId':'Txsffypukmmeg3iwl3w5a5s3vzy',
+ 'nid':'Txsffypukmmeg3iwl3w5a5s3vzy',
+ 'totalTrackCount':10,
+ 'estimatedSize':'17229205',
+ 'albumId':'Bdkf6ywxmrhflvtasnayxlkgpcm',
+ 'beatsPerMinute':0,
+ 'genre':'Progressive Metal',
+ 'playCount':7,
+ 'artistArtRef':[{'url': 'http://lh3.ggpht.com/...'}],
+ 'kind':'sj#track',
+ 'artist':'Opeth',
+ 'lastModifiedTimestamp':'1330881158830924',
+ 'clientId':'+eGFGTbiyMktbPuvB5MfsA',
+ 'durationMillis':'418000'
+ }
+
+Програма буде працювати з ключем 'artist', який вертає ім'я виконавця треку, або 'artistId', який вертає список ID виконавців, якщо їх декілька.
+
+Після отримання 'artistId', за допомогою методу get_artist_info можна отримати python словник з інформацією про даного виконавця.
+
+Нижче наведено приклад спрощеного словника, який буде використовуватися (без альбомів та треків виконавця).
+
+ {'artistArtRef': 'http://lh3.googleusercontent.com/eAHCPocGFc93TMKjuzUQxevY8-w...',
+  'artistArtRefs': [{'aspectRatio': '2',
+                     'autogen': True,
+                     'kind': 'sj#imageRef',
+                     'url': 'http://lh3.googleusercontent.com/eAHCPocGFc93TMKjuzUQxevY8-w...'},
+                    {'aspectRatio': '1',
+                     'autogen': True,
+                     'kind': 'sj#imageRef',
+                     'url': 'http://lh3.googleusercontent.com/0oePJvD8CHfxNMN33j24JErY_p...'}],
+  'artistId': 'Aycni7lixaqzmbpsypgz...',
+  'kind': 'sj#artist',
+  'name': 'Artist Name'}
+
+Програма буде працювати з ключем 'name', який вертає ім'я виконавця зі заданим ID.
