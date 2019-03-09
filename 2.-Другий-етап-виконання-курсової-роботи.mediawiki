@@ -56,3 +56,24 @@
   'name': 'Artist Name'}
 
 Програма буде працювати з ключем 'name', який вертає ім'я виконавця зі заданим ID.
+
+----
+Метод get_all_playlists() буде вертати список python словників - всіх доданих плейлистів користувача (без головної фонотеки)
+
+Приклад одного словника-плейлиста:
+
+ {'accessControlled': False,
+   'creationTimestamp': '1540875492318848',
+   'deleted': False,
+   'description': '',
+   'id': '792d12bd-c3ed-45bc-8090-a7dde38...',
+   'kind': 'sj#playlist',
+   'lastModifiedTimestamp': '1540877432706088',
+   'name': 'Playlist Name',
+   'ownerName': 'Віталій Папка',
+   'recentTimestamp': '1540875491549000',
+   'shareToken': 'AMaBXyneSjUR8fUOlW2GojKuPwfpitPGC_...',
+   'tracks':[...]
+ }  
+
+Програма буде працювати з ключем 'tracks', який вертає список python словників - треків даного плейлисту (приклад словника одного треку наведено вище).
